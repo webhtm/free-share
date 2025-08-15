@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Navigate Button</title>
+  <title>FreeShare</title>
   <style>
     .container {
       text-align: center;
@@ -14,38 +14,55 @@
       padding: 10px 20px;
       font-size: 18px;
       cursor: pointer;
-      background-color: #4CAF50;
+      background-color: #4290f5;
       color: white;
       border: none;
       border-radius: 5px;
       transition: background-color 0.3s;
     }
     .nav-button:hover {
-      background-color: #45a049;
+      background-color: #425af5;
+      cursor: pointer;
     }
-    h1, p, li {
+    body {
       font-family: arial;
     }
     body {
       background-color: #333;
       color: whitesmoke;
     }
+    #hl:hover {
+        color: #42c5f5;
+        cursor: pointer;
+    }
+    h1 {
+        transition: 0.17s all;
+    }
   </style>
 </head>
 <body>
 
   <div class="container">
-    <h1>FreeDrive</h1>
-    <p>This may take you to an other site becuase this is a websim project</p>
+    <h1 onclick="window.location.href='https://websim.com/@lightkiss58980257/sharevault-secure-file-sharing'" id="hl">FreeShare (click to open)</h1>
+    <p>This may take you to an other site becuase this is a Websim project</p>
     <p>Here are some games you can get here</p>
     <p>All of them are protected with one password: 2526</p>
+    
     <li>Budgie Pairs: ID: budgiepairs</li>
+    <br>
     <li>Reflex Tester: ID: reflextester</li>
+    <br>
     <li>Crystal Ball (New): ID: crystalball</li>
+    <br>
     <li>Magic 8-Ball: ID: magic8ball</li>
-    <li>Minesweeper: ID: minesweeper</li>
-    <button class="nav-button" onclick="window.location.href='https://example.com'">Open FreeDrive</button>
+    <br>
+    <li>Minesweeper: ID: minesweeper</li
+    <br>
+    <h1>How to use FreeShare</h1>
+    <p>To get a file, click the "Get" tab and enter ID and password (if protected) in the fields</p>
+    <p>To share a file, click the "Share" tab which is selected by default, upload a file, enter ID (optional) because it is auto-generated, enter password for security (optional), click on "Share File"</p>
+    <p>To view/delete your shared files, click "Shared Files" tab, where you can see shared files, download them, and delete sharing</p>
+    <button class="nav-button" onclick="window.location.href='https://websim.com/@lightkiss58980257/sharevault-secure-file-sharing'">Open FreeShare</button>
   </div>
 
 </body>
-</html>
